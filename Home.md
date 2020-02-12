@@ -13,14 +13,14 @@ All the dialogs can be presented as "tasks". So the first key in dialog's json w
 ## Actions:
 **send_message:**
 
-    message_text: (string)
+    message_text: (string) required
     buttons: (array of strings)
 
 **receive_message:**
 
-    text_to_equal: (string)
+    text_to_equal: (string) required
 
 **send_photo:**
 
-    path: (string)
+    path: (string) required
     text: (string)
