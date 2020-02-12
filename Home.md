@@ -24,3 +24,4 @@ All the dialogs can be presented as "tasks". So the first key in dialog's json w
 
     path: (string) required
     text: (string)
+    buttons: (array of strings)
