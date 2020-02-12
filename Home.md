@@ -19,3 +19,8 @@ All the dialogs can be presented as "tasks". So the first key in dialog's json w
 **receive_message:**
 
     text_to_equal: (string)
+
+**send_photo:**
+
+    path: (string)
+    text: (string)
